@@ -1,0 +1,16 @@
+FUNCTIONALITIES:
+
+Create Account
+Deposit Money
+Withdraw Money  
+Details of the user
+Update Details
+Delete Account
+
+We copy entire data.json to our current file(infile) so that updating user data from time to time becomes easier.
+When all the updates are done, finally the dummy data is updated in main data.jsom file.
+Otherwise, we will have to access the data from the main data.json file again and again.
+
+@staticmethod is a decorator that defines a method that belongs to the class but does not receive self or 
+cls automatically. No self, no object needed.
+Self is called on an object. Staticmethod is directly called on class.

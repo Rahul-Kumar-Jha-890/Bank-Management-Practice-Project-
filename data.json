@@ -1,0 +1,26 @@
+[
+    {
+        "name": "Rahul",
+        "age": 22,
+        "email": "rj@gmail.com",
+        "pin": 7890,
+        "accountNo": "1234",
+        "balance": 0
+    },
+    {
+        "name": "Rahul Jha",
+        "age": 23,
+        "email": "",
+        "pin": 7890,
+        "accountNo": "GP7x#6",
+        "balance": 4000
+    },
+    {
+        "name": "Harshit",
+        "age": 20,
+        "email": "harshit@gmail.com",
+        "pin": 8907,
+        "accountNo": "1CE98R",
+        "balance": 1000
+    }
+]
